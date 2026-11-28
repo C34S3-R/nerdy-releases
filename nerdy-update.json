@@ -1,8 +1,8 @@
 {
-  "versionName": "1.30.3",
-  "versionCode": 40,
-  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.3/nerdy-1.30.3.apk",
-  "sha256": "6d187f9e0249640c77f809147e191b94631db231d052dbc41d1f93efe9b55546",
-  "releaseNotes": "Nerdy 1.30.3 - manual sessions now file as Focus/Technical unless you pick; landscape focus room fixed; accessibility drop watchdog added",
-  "publishedAt": "2026-11-27T13:30:47Z"
+  "versionName": "1.30.4",
+  "versionCode": 41,
+  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.4/nerdy-1.30.4.apk",
+  "sha256": "4af747b3b4b2f4bb64bcc9a4202ae88b7cf75a512afc07951af64137d0beffe5",
+  "releaseNotes": "Nerdy 1.30.4 - fix crash: wall Back-to-focus now falls back to Home if Focus room cannot start; session-type, dropdown, watchdog, landscape fixes",
+  "publishedAt": "2026-11-28T21:00:44Z"
 }
