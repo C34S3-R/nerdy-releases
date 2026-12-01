@@ -1,8 +1,8 @@
 {
-  "versionName": "1.30.4",
-  "versionCode": 41,
-  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.4/nerdy-1.30.4.apk",
-  "sha256": "4af747b3b4b2f4bb64bcc9a4202ae88b7cf75a512afc07951af64137d0beffe5",
-  "releaseNotes": "Nerdy 1.30.4 - fix crash: wall Back-to-focus now falls back to Home if Focus room cannot start; session-type, dropdown, watchdog, landscape fixes",
-  "publishedAt": "2026-11-28T21:00:44Z"
+  "versionName": "1.30.5",
+  "versionCode": 42,
+  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.5/nerdy-1.30.5.apk",
+  "sha256": "8df81b53b4515f4d0b07d65e878abf1237895eee1478fb0d9483c8ac0d7f63e8",
+  "releaseNotes": "Nerdy 1.30.5 - a session you start by hand is no longer filed as School work: it takes the activity type you pick (Focus by default) and matching titles are guessed (Study, Project, Code).",
+  "publishedAt": "2026-12-01T07:05:55Z"
 }
