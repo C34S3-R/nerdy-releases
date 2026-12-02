@@ -1,8 +1,8 @@
 {
-  "versionName": "1.30.7",
-  "versionCode": 44,
-  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.7/nerdy-1.30.7.apk",
-  "sha256": "63579655935ff1cef492c8ec2029a286322bf652299c5c6d51fd3f33547cb5aa",
-  "releaseNotes": "Fixes the crash when the accessibility settings screen is missing, hardens notifications on older Android versions, and makes the updater take the newest release across all mirrors.",
-  "publishedAt": "2026-12-02T09:40:20Z"
+  "versionName": "1.30.8",
+  "versionCode": 45,
+  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.8/nerdy-1.30.8.apk",
+  "sha256": "f98d18a00edb38cf55f13db0359298b253fe47eafdb44000d156681d028ce59d",
+  "releaseNotes": "Accessibility, permission, and logic fixes from bug report.",
+  "publishedAt": "2026-12-02T16:28:58Z"
 }
