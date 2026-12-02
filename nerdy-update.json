@@ -1,8 +1,8 @@
 {
-  "versionName": "1.30.6",
-  "versionCode": 43,
-  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.6/nerdy-1.30.6.apk",
-  "sha256": "42cdb8a032710c5e442ac2223a4f1c1964a04a402bd8ba55a50415f3e680871c",
-  "releaseNotes": "Nerdy 1.30.6 - the Open settings button no longer closes the app: it opens the Nerdy service page, then the accessibility list, then Settings, and only skips if none of them can open.",
-  "publishedAt": "2026-12-01T08:35:54Z"
+  "versionName": "1.30.7",
+  "versionCode": 44,
+  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.7/nerdy-1.30.7.apk",
+  "sha256": "63579655935ff1cef492c8ec2029a286322bf652299c5c6d51fd3f33547cb5aa",
+  "releaseNotes": "Fixes the crash when the accessibility settings screen is missing, hardens notifications on older Android versions, and makes the updater take the newest release across all mirrors.",
+  "publishedAt": "2026-12-02T09:40:20Z"
 }
