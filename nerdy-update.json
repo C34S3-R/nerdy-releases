@@ -1,8 +1,8 @@
 {
-  "versionName": "1.30.8",
-  "versionCode": 45,
-  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.8/nerdy-1.30.8.apk",
-  "sha256": "f98d18a00edb38cf55f13db0359298b253fe47eafdb44000d156681d028ce59d",
-  "releaseNotes": "Accessibility, permission, and logic fixes from bug report.",
-  "publishedAt": "2026-12-02T16:28:58Z"
+  "versionName": "1.30.9",
+  "versionCode": 46,
+  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.9/nerdy-1.30.9.apk",
+  "sha256": "f77db9cc7bb29b5882bfb66461544e7b14fe5ed1a1c1c54220c80b50a16a9472",
+  "releaseNotes": "Screen-time gate is now opt-in, can be unlocked for 10 minutes, and stays out of the way of essential apps.",
+  "publishedAt": "2026-12-03T08:51:40Z"
 }
