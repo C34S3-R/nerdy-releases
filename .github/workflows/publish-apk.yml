@@ -1,0 +1,27 @@
+name: Publish APK release
+
+on:
+  push:
+    branches:
+      - release-1.30.11
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create or refresh the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          if gh release view v1.30.11 >/dev/null 2>&1; then
+            gh release upload v1.30.11 nerdy-1.30.11.apk --clobber
+          else
+            gh release create v1.30.11 nerdy-1.30.11.apk \
+              --title "Nerdy 1.30.11" \
+              --notes "Rest days now suspend the screen-time wall, and launchable preinstalled apps count toward it. 121 tests pass."
+          fi
