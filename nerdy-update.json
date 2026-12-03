@@ -1,8 +1,8 @@
 {
-  "versionName": "1.30.10",
-  "versionCode": 47,
-  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.10/nerdy-1.30.10.apk",
-  "sha256": "63ba7357f0ce19f70d4eda5ced0cf1d8cdacd9c98d5b20eaa231ea0c470bc4f9",
-  "releaseNotes": "Day-rollover, screen-time gate, timetable alarm and updater fixes. 119 tests pass.",
-  "publishedAt": "2026-12-03T09:38:38Z"
+  "versionName": "1.30.11",
+  "versionCode": 48,
+  "url": "https://github.com/C34S3-R/nerdy-releases/releases/download/v1.30.11/nerdy-1.30.11.apk",
+  "sha256": "16c737b75dbf24f01654bb859f715dbae730308d48a1ae03abf8db7e76a41ff1",
+  "releaseNotes": "Rest days now suspend the screen-time wall, and launchable preinstalled apps count toward it. 121 tests pass.",
+  "publishedAt": "2026-12-03T09:47:45Z"
 }
